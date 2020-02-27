@@ -1,1 +1,1 @@
-* [BGC Argo]
+* [[BGC Argo]]
