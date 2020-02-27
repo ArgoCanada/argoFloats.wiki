@@ -1,3 +1,5 @@
+**List of parameters**
+
 ```R
 sort(unique(unlist(strsplit(ai@data$index$parameters, ' '))))
  [1] "BBP470"                                    
@@ -78,4 +80,23 @@ sort(unique(unlist(strsplit(ai@data$index$parameters, ' '))))
 [76] "UV_INTENSITY_NITRATE"                      
 [77] "VK_PH"                                     
 [78] "VRS_PH" 
+```
+
+**Table of parameter incidence**
+
+```R
+> table(unlist(lapply(ai[["parameters"]], function(s) strsplit(s,split=" ")[[1]])))
+
+            BBP470             BBP532             BBP700           BBP700_2          BISULFIDE 
+               409               8028              73817                409                599 
+              CDOM               CHLA               CNDC              CP660 DOWN_IRRADIANCE380 
+             34507              75926                329               4853              34564 
+DOWN_IRRADIANCE412 DOWN_IRRADIANCE443 DOWN_IRRADIANCE490 DOWN_IRRADIANCE555    DOWNWELLING_PAR 
+             35784               1220              35784                627              35157 
+              DOXY              DOXY2              DOXY3            NITRATE   PH_IN_SITU_TOTAL 
+            187239               3657                513              38401              16165 
+              PRES               PSAL               TEMP          TURBIDITY     UP_RADIANCE412 
+            198410             198410             198410               2109                627 
+    UP_RADIANCE443     UP_RADIANCE490     UP_RADIANCE555 
+               627                627                627 
 ```
