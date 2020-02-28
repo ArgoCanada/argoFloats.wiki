@@ -1,3 +1,1 @@
 * [[BGC Argo]]
-
-* [[Merge Argo]]
