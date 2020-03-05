@@ -1,1 +1,1 @@
-* [[BGC parameters]]
+* [[argo_bgc parameters]]
