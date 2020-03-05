@@ -1,5 +1,5 @@
 * [[Official Nicknames]]
 
-* [[argo_bgc]]
+* [[BGO Argo]]
 
-* [[argo_merge]]
+* [[Merge Argo]]
