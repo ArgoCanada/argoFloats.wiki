@@ -1,8 +1,8 @@
 I have wondered for a *long* time how to build vignettes in RStudio, and also how to install them.  I think the following works, but I am not entirely sure.
 
-1. First, ensure that the vignette actually builds, by loading `argoFloats.proj` into RStudio.  Depending on the OS, that will probably set the working directory correctly to the `argoFloats` source directory, but, if not, do so.  Then, open the  `vignettes/argoFloats.Rmd` file and click the icon to "knit" it.  If this fails, or if you are displeased with the vignette, stay at this step, editing and building until you like the result.
+**Step 1.** First, ensure that the vignette actually builds, by loading `argoFloats.proj` into RStudio.  Depending on the OS, that will probably set the working directory correctly to the `argoFloats` source directory, but, if not, do so.  Then, open the  `vignettes/argoFloats.Rmd` file and click the icon to "knit" it.  If this fails, or if you are displeased with the vignette, stay at this step, editing and building until you like the result.
 
-2. Still in the RStudio and still in the `argoFloats` working directory, do
+**Step 2.** Still in the RStudio and still in the `argoFloats` working directory, do
 ```R
 devtools::build_vignettes()
 ```
@@ -13,7 +13,7 @@ Copying argoFloats.Rmd to doc/
 ```
 which tells you that this has worked. Do not proceed to further steps until this works without error.  Go back to step 1 to fix any problems.
 
-3. Again, still in Studio and the `argoFloats` working directory, do
+**Step 3.** Again, still in Studio and the `argoFloats` working directory, do
 ```R
 devtools::build()
 devtools::load_all()
