@@ -19,10 +19,18 @@ devtools::build()
 devtools::load_all()
 ```
 
-At this stage, I think vignette will be built into the package, and that you will be able to use
+At this stage, I think vignette will be built into the package, so you'd think that
 ```R
+library(argoFloats)
 browseVignettes('argoFloats')
 ```
-to see the vignette.
+would let you see the vignette, but for some reason you must add an extra step:
+```R
+library(argoFloats)
+devtools::load_all()
+browseVignettes('argoFloats')
+```
 
-**PROVISO.** The above is just a set of notes, from a session where I got something that seemed to work.  This needs verification.
+**Caveats.**
+1. I have *no idea* why the `library()` call doesn't work by itself.
+2. I do not know whether this process will affect what happens if the package is submitted to CRAN.  I think it might break something, actually, because CRAN has limits on documentation.
