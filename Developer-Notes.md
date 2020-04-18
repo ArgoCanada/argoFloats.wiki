@@ -1,1 +1,1 @@
-* [[How to build/install vignettes]]
+* [[How to build and access package vignettes]]
