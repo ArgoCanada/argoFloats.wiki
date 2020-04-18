@@ -6,7 +6,12 @@ I have wondered for a *long* time how to build vignettes in RStudio, and also ho
 ```R
 devtools::build_vignettes()
 ```
-To build the vignettes.  This can be slow.  Do not proceed to further steps until this works without error.  Go back to step 1 to fix any problems.
+To build the vignettes.  This can be slow.  After a while, you should see
+```R
+Moving argoFloats.html, argoFloats.R to doc/
+Copying argoFloats.Rmd to doc/
+```
+which tells you that this has worked. Do not proceed to further steps until this works without error.  Go back to step 1 to fix any problems.
 
 3. Again, still in Studio and the `argoFloats` working directory, do
 ```R
