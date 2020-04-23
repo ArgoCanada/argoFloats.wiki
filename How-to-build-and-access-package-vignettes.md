@@ -22,12 +22,11 @@ which tells you that this has worked. Do not proceed to further steps until this
 Again, still in Studio and the `argoFloats` working directory, do
 ```R
 devtools::build()
-devtools::load_all()
 ```
 
 ### Accessing the vignette
 
-At this stage, I think vignette will be built into the package, so you'd think that
+At this stage, on might think that
 ```R
 library(argoFloats)
 browseVignettes('argoFloats')
