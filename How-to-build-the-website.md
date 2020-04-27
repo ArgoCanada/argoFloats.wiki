@@ -26,7 +26,7 @@ git push
 to send your changes for the "develop" branch up to github.com.
 
 Next, switch to the master branch and merge "develop" in.
-``
+```
 git checkout master
 git merge --no-ff develop
 ```
