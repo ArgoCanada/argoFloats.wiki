@@ -17,8 +17,11 @@ Execution halted
 Exited with status 1.
 ```
 
-It is possible to determine where the error is arising by doing the following code in the terminal:
+Below is how to determine where the problem arises:
 
 ```
 $ Rscript -e 'tools::showNonASCIIfile("vignettes/qc.Rmd[0/193]
+260: 1.Wong, Annie, Robert Keeley, Thierry Carval, and Argo Data Management Team. <e2><80><9c>Argo Quality Control Manual for CTD and Trajectory Data,<e2><80><9d> January 1, 2020. https://archimer.ifremer.fr/doc/00228/33951/.
 ```
+
+To then solve this issue, at the beginning of the Rmarkdown in the YAML, change %\VignetteEncoding[utf-8]{inputenc} to %\VignetteEncoding{UTF-8}
