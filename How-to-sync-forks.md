@@ -1,4 +1,4 @@
-To sync a fork, and have it up to date with a branch do the following in the terminal:
+To sync a fork, and have it up to date with a branch, type the following in the terminal:
 
 Step 1:
 ```
