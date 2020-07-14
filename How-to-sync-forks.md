@@ -1,4 +1,5 @@
 To sync a fork, and have it up to date with a branch do the following in the terminal:
+
 Step 1:
 ```
 git rebase upstream/develop
