@@ -4,3 +4,4 @@
 * [[How to view vignettes in argoFloats package]]
 * [[How to fix non-ASCII error when building vignettes]]
 * [[How to sync forks]]
+* [[How to paste word before `bquote`]]
