@@ -13,4 +13,4 @@ runApp()
 ```
 in the R console (or, if you wish, click an icon in an RStudio window that is open to the `app.R` source).
 
-The development loop is now very fast: stop the app -> change `app.R` -> `runApp()` -> (repeat). Since the index data are cached in the session, you'll find that `mapApp()` opens in a second or two.
+The development loop is now very fast.  Just relaunch the app after every edit to `app.R`. Since the index data are cached in the session, you'll find that `mapApp()` displays its initial screen in a few seconds.
