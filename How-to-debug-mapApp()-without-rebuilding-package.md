@@ -3,7 +3,7 @@ It can take a minute or two to build the package (depending on whether you're re
 Here's how. In R, do
 ```R
 library(argoFloats)
-ishiny::shinyOptions(age=10, destdir="~/data/argo",argoServer=argoDefaultServer(),colLand="lightgray",debug=0)
+shiny::shinyOptions(age=10, destdir="~/data/argo",argoServer=argoDefaultServer(),colLand="lightgray",debug=0)
 ```
 (change the `debug` if you wish) and then navigate to the `inst/shiny/mapApp` directory, and do as follows in R to launch `mapApp()`
 ```R
